@@ -1,0 +1,64 @@
+SEAL
+  repository: https://github.com/microsoft/SEAL.git
+  commit: 119dc32e135cb89c1062076a69310d4413ebc824
+  build: Release, static, C++17 compatibility, project-local prefix
+
+vectorized_batchpir
+  repository: https://github.com/mhmughees/vectorized_batchpir.git
+  commit: 1a81869e28ca2258f07e32feef063413633e3bae
+  patch: patches/vectorized_batchpir
+
+volepsi
+  repository: https://github.com/ladnir/volepsi.git
+  commit: ed943f5f814591cdf864777c73b7bc9e7526c1a8
+  build: Release, C++20, SSE enabled, Boost/CPSI/OPPRF/GMW/bitpolymul disabled
+
+libOTe
+  repository: https://github.com/osu-crypto/libOTe.git
+  commit: d55867114c78272be7142bd67ebdcb346fec8621
+  build: Release, C++20, silent OT/VOLE and circuits enabled, no Boost, no bitpolymul
+
+cryptoTools
+  repository: https://github.com/ladnir/cryptotools.git
+  commit: 3dfa3a37a061c7db2ab40e8e0239a501f3b9ed5c
+
+libsodium
+  repository: https://github.com/osu-crypto/libsodium.git
+  commit: 778c9cf491fdeeef362512fb964db0943732f275
+  build: static project-local prefix, no PIC
+
+coproto
+  repository: https://github.com/ladnir/coproto.git
+  commit: adcfcc47e86190fd26be49d37caefcff9020f6b9
+  build: Release, C++20, no Boost, no OpenSSL, no PIC
+
+macoro
+  repository: https://github.com/ladnir/macoro.git
+  commit: 6869ffa31f9e94211815f9fc3921d2a924ab8646
+
+function2
+  repository: https://github.com/Naios/function2.git
+  commit: 02ca99831de59c7c3a4b834789260253cace0ced
+
+sparsehash-c11
+  repository: https://github.com/sparsehash/sparsehash-c11.git
+  commit: edd6f1180156e76facc1c0449da245208ab39503
+  archive_sha256: c242b6043e6fb79d649bafd6581a3c4d37429cc2f43f99b62c23e6b9e55eb6c0
+
+APSI
+  repository: https://github.com/microsoft/APSI.git
+  commit: b967a126b4e1c682b039afc2d76a98ea2c993230
+  selected_sources: common/apsi/oprf and common/apsi/fourq only
+
+ABY
+  repository: https://github.com/encryptogroup/ABY.git
+  commit: d8e69414d091cafc007e65a03ef30768ebaf723d
+  build: Release, ABY_BUILD_EXE=OFF, project-local GMP prefix
+  selected_backend: AES-128 full Yao
+  patch: patches/encrypto_utils
+
+GMP
+  source: https://ftp.gnu.org/gnu/gmp/gmp-6.3.0.tar.xz
+  version: 6.3.0
+  archive_sha256: a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898
+  build: static, Release, project-local prefix

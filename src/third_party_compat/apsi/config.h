@@ -1,0 +1,6 @@
+#pragma once
+
+#define APSI_VERSION "0.12.0"
+#define APSI_VERSION_MAJOR 0
+#define APSI_VERSION_MINOR 12
+#define APSI_VERSION_PATCH 0
